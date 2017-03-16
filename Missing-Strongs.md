@@ -4,13 +4,13 @@ Here's how this list was put together...
 
 I firstly iterated over `lexemes.yaml` looking for entries without Strongs.
 
-I then looked for those lemmas in the lemmatisation of Nestle 1904 (which has both lemmas and Strongs numbers), in Abbott-Smith (which also gives Strongs for each headword), and in the Strongs Dictionary in XML (which, of course, maps Strongs numbers to lemmas). In what follows, `N` means Nestle 1904 lemmatisation, `AS` means Abbott-Smith, `SD` means Strongs Dictionary. The look up I did in each of those three was case-insensitive and the lowercase `n`, `as`, and `sd` means the match differed in case but was otherwise equal. It is possible additional matches would be found if other fuzziness was introduced to mapping (e.g. dropping accents or allowing for minor spelling variation). It's not clear to me it's worth the time to implement that versus just manual inspection. 
+I then looked for those lemmas in the lemmatisation of Nestle 1904 (which has both lemmas and Strongs numbers), in Abbott-Smith (which also gives Strongs for each headword), and in the Strongs Dictionary in XML (which, of course, maps Strongs numbers to lemmas). In what follows, `N` means Nestle 1904 lemmatisation, `AS` means Abbott-Smith, `SD` means Strongs Dictionary. The look-up I did in each of those three was case-insensitive and the lowercase `n`, `as`, and `sd` means the match differed in case but was otherwise equal. It is possible additional matches would be found if other fuzziness was introduced to mapping (e.g. dropping accents or allowing for minor spelling variation). It's not clear to me it's worth the time to implement that versus just manual inspection. 
 
 I then output the results of this mapping (e.g. that `ἀγγέλλω` is `518` according to `{N}` or `ἄγε` is `33` according to `{AS, SD}`).
 
 I then worked through a list provided by Eliran Wong (`EW` in the data below) of missing Strongs and his suggested values to use.
 
-In 125 cases, Eliran agreed with the output from my script. That doesn't mean the number is uncontroversially acceptable, though. It's entirely possible both Eliran's source and my sources are both wrong. For example, is  `4867` really the best Strongs number for `ἀθροίζω`? (See **Broad issues for discussion** below*)
+In 125 cases, Eliran agreed with the output from my script. That doesn't mean the number is uncontroversially acceptable, though. It's entirely possible both Eliran's source and my sources are both wrong. For example, is  `4867` really the best Strongs number for `ἀθροίζω`? (See **Broad issues for discussion** below)
 
 In 2 cases, Eliran provided a number but it isn't actually missing in `lexemes.yaml` so we need to just work out the concern or issue there.
 
