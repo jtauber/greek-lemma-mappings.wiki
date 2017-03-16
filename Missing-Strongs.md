@@ -31,7 +31,8 @@ If we do include these (somewhat dubious but still potentially useful) numbers i
 3. people work through as much or as little as they like solo making their own notes
 4. we capture those notes either in a shared Google doc or individual GitHub issues (pros and cons for each. Google doc is easier to scan in full and see the big picture and 201 GitHub issues seems overwhelming. On the other hand, GitHub issues would give us a fine-grained paper-trail for all data).
 5. we have another call to go through our input and see if we can get consensus in each case
-6. I republish `lexemes.yaml` with due acknowledgement to all contributors
+6. we end up with a version of the data below annotated with our opinions, explanations, and decisions
+7. I republish `lexemes.yaml` with due acknowledgement to all contributors
 
 ## Data to work through
 
