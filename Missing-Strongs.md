@@ -18,13 +18,16 @@ In 45 cases, Eliran provided a number that wasn't provided by my sources. This c
 
 In 29 cases, Eliran's number disagrees with the sources I used. In each of these cases we again need to work out what the situation is.
 
-
 ## Broad issues for discussion
+
+More issues may come up as people read this document, but the primary one is simply how we handle various sources' attempts to shoe-horn lexemes into Strongs by conflating different words.
+
+If we do include these (somewhat dubious but still potentially useful) numbers in `lexemes.yaml` perhaps we someone how distinguish them. On a related note, we may want `lexemes.yaml` to include the canonical Strongs headword for the number given (if such a thing is possible).
 
 ## Possible process
 
 1. make sure people read through all the above and understand what's been done, what the data is claiming, and what needs to be determined.
-2. we have a call to discuss the broad issue(s)
+2. we have a call to discuss the broad issue(s) and also possibly discuss if there is some further automated queries it would be worth running and sharing with the team before the manual work begins
 3. people work through as much or as little as they like solo making their own notes
 4. we capture those notes either in a shared Google doc or individual GitHub issues (pros and cons for each. Google doc is easier to scan in full and see the big picture and 201 GitHub issues seems overwhelming. On the other hand, GitHub issues would give us a fine-grained paper-trail for all data).
 5. we have another call to go through our input and see if we can get consensus in each case
