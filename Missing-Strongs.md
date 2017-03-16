@@ -32,7 +32,7 @@ In 29 cases, Eliran's number disagrees with the sources I used. In each of these
 
 ## Data to work through
 
-1. my list and EW agree [125]:
+#### my list and EW agree [125]:
 
 ```
 ἀγγέλλω 518 {N}
@@ -160,14 +160,14 @@ In 29 cases, Eliran's number disagrees with the sources I used. In each of these
 ὠτάριον 5621 {N, AS}
 ```
 
-2. in EW's list but lexemes.yaml already has it [2]:
+#### in EW's list but lexemes.yaml already has it [2]:
 
 ```
 ἄπειμι 548
 βάτος 942
 ```
 
-3. missing from my list but EW provides [45]:
+#### missing from my list but EW provides [45]:
 
 ```
 ἅλα 217
@@ -217,7 +217,7 @@ In 29 cases, Eliran's number disagrees with the sources I used. In each of these
 ψίξ 5589
 ```
 
-4. my list and EW disagree [29]:
+#### my list and EW disagree [29]:
 
 ```
 Ἀδμίν 284 {n} vs 689
