@@ -278,13 +278,6 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀναβάλλω
     SD:
         - ἀναβάλλομαι
-346:
-    AS:
-        - ἀνα-κεφαλαιόω, ῶ
-    N:
-        - ἀνακεφαλαιόω
-    SD:
-        - ἀνακεφαλαίομαι
 394:
     AS:
         - ἀνα-τίθημι
@@ -647,6 +640,18 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ὑπεραίρω
     SD:
         - ὑπεραίρομαι
+```
+
+### ACTIVE VS MIDDLE + ACCENTUATION
+
+```
+346:
+    AS:
+        - ἀνα-κεφαλαιόω, ῶ
+    N:
+        - ἀνακεφαλαιόω
+    SD:
+        - ἀνακεφαλαίομαι
 ```
 
 ### DIFFERENT DEGREES
