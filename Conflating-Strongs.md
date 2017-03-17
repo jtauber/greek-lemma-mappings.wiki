@@ -742,7 +742,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - σύρτις
 ```
 
-### ACCENTUATION (MISSING) + BREATHING [manual and incomplete]
+### ACCENTUATION (MISSING) + BREATHING [automated]
 
 ```
 239:
@@ -752,6 +752,25 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἁλληλουϊά
     SD:
         - ἀλληλουϊα
+```
+
+### ACCENTUATION (MISSING) + BREATHING (MISSING) [automated]
+
+```
+4231:
+    AS:
+        - πραγματεύομαι
+    N:
+        - πραγματευομαι
+    SD:
+        - πραγματεύομαι
+5598:
+    AS:
+        - Ω, ω, ὦ μέγα
+    N:
+        - Ὦ
+    SD:
+        - Ω
 ```
 
 ### ACCENTUATION + IOTA SUBSCRIPT [manual and incomplete]
