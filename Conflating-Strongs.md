@@ -773,7 +773,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - Ω
 ```
 
-### ACCENTUATION + IOTA SUBSCRIPT [manual and incomplete]
+### ACCENTUATION + IOTA SUBSCRIPT [automated]
 
 ```
 121:
