@@ -22,7 +22,7 @@ In 29 cases, Eliran's number disagrees with the sources I used. In each of these
 
 More issues may come up as people read this document, but the primary one is simply how we handle various sources' attempts to shoe-horn lexemes into Strongs by conflating different words.
 
-If we do include these (somewhat dubious but still potentially useful) numbers in `lexemes.yaml` perhaps we someone how distinguish them. On a related note, we may want `lexemes.yaml` to include the canonical Strongs headword for the number given (if such a thing is possible).
+If we do include these (somewhat dubious but still potentially useful) numbers in `lexemes.yaml` perhaps we someone how distinguish them. On a related note, we may want `lexemes.yaml` to include the canonical Strongs headword for the number given (if such a thing is possible). See [[Conflating Strongs]] for some more thoughts.
 
 ## Possible process
 
