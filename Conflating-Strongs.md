@@ -444,3 +444,14 @@ To be clear: some of these aren't that problematic. But I still give them as exa
     SD:
         - ἀντιπέραν
 ```
+
+## Possible Solutions
+
+Perhaps the simplest solution is that we distinguish in an entry in `lexemes.yaml` between:
+
+* this is clearly the Strongs that should be used for this word (identical word or minor spelling / capitalisation / diacritic difference)
+* this is a Strongs number that people have shoe-horned this word into because there isn't actually a good Strongs number for it
+
+and possible include in a separate field the "canonical Strongs" for the number given.
+
+For example, perhaps in the entry for `ἀγγέλλω`, we don't say that it has a `strongs` of `518` but rather it has an `alt-strongs` of `518` and the canonical lemma for `518` is actually `ἀπαγγέλλω`. 
