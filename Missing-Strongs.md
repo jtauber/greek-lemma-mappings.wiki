@@ -34,6 +34,13 @@ If we do include these (somewhat dubious but still potentially useful) numbers i
 6. we end up with a version of the data below annotated with our opinions, explanations, and decisions
 7. I republish `lexemes.yaml` with due acknowledgement to all contributors
 
+## Homework
+
+* read through this document (you can skim the data but make sure you understand the prose)
+* read [[Conflating Strongs]] for an further understanding of the nature of the issues we'll be deciding on (again you can skim the raw data but make sure you understand the prose, including the _Possible Solutions_ at the end)
+* get broadly familiar with the various mappings I've generated in this repo
+* [optional] read Ulrik and my 2006 paper [A New Numbering System for Greek New Testament Lexemes](https://www.academia.edu/19660777/A_New_Numbering_System_for_Greek_New_Testament_Lexemes_2006_)
+
 ## Data to work through
 
 #### my list and EW agree [125]:
