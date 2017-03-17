@@ -37,9 +37,9 @@ If we do include these (somewhat dubious but still potentially useful) numbers i
 ## Homework
 
 * read through this document (you can skim the data but make sure you understand the prose)
-* read [[Conflating Strongs]] for an further understanding of the nature of the issues we'll be deciding on (again you can skim the raw data but make sure you understand the prose, including the _Possible Solutions_ at the end)
+* read [[Conflating Strongs]] for n further understanding of the nature of the issues we'll be deciding on (again you can skim the raw data but make sure you understand the prose, including the _Possible Solutions_ at the end)
 * get broadly familiar with the various mappings I've generated in this repo
-* [optional] read Ulrik and my 2006 paper [A New Numbering System for Greek New Testament Lexemes](https://www.academia.edu/19660777/A_New_Numbering_System_for_Greek_New_Testament_Lexemes_2006_)
+* [optional] read Ulrik and my 2006 paper [A New Numbering System for Greek New Testament Lexemes](https://www.academia.edu/19660777/A_New_Numbering_System_for_Greek_New_Testament_Lexemes_2006_) for a broader context (although the task at hand is JUST to add Missing Strongs to `lexemes.yaml`, it will eventually serve the greater goal)
 
 ## Data to work through
 
