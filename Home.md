@@ -1,1 +1,1 @@
-Welcome to the greek-lemma-mappings wiki!
+Home for discussion notes relevant to this project.
