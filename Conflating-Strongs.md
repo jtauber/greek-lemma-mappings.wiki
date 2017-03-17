@@ -642,7 +642,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ὑπεραίρομαι
 ```
 
-### ACTIVE VS MIDDLE + ACCENTUATION
+### ACTIVE VS MIDDLE + MINOR SPELLING
 
 ```
 346:
