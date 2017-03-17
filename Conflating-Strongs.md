@@ -6,7 +6,7 @@ Here I want to note some examples and some possible solutions as a background to
 
 ## Differences between {N} and {SD}
 
-I've (so far) gone through the first 500 strongs numbers and categorised differences between {N} and {SD}.
+I've (so far) gone through the first 500 Strongs numbers and categorised differences between {N} and {SD}.
 
 To be clear: some of these aren't that problematic. But I still give them as examples of the kind of thing going on.
 
