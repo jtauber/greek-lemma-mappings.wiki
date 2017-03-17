@@ -695,6 +695,52 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ὠόν
 ```
 
+### CAPITALISATION [automated]
+
+```
+910:
+    AS:
+        - βαπτιστής, -ου, ὁ
+    N:
+        - βαπτιστής
+    SD:
+        - Βαπτιστής
+1042:
+    AS:
+        - Γαββαθα, ἡ, indecl.
+    N:
+        - Γαββαθά
+    SD:
+        - γαββαθά
+2959:
+    AS:
+        - κυρία
+    N:
+        - κυρία
+    SD:
+        - Κυρία
+4436:
+    AS:
+        - πύθων, -ωνος, ὁ
+    N:
+        - πύθων
+    SD:
+        - Πύθων
+4519:
+    AS:
+        - σαβαώθ, indecl.
+    N:
+        - Σαβαώθ
+    SD:
+        - σαβαώθ
+4950:
+    AS:
+        - Σύρτις, -εως, acc -ιν, ἡ
+    N:
+        - Σύρτις
+    SD:
+        - σύρτις
+```
 
 ### ACCENTUATION (MISSING) + BREATHING [manual and incomplete]
 
