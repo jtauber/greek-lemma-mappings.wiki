@@ -785,7 +785,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἄθωος
 ```
 
-### ACCENTUATION + BREATHING [manual and incomplete]
+### ACCENTUATION + BREATHING [automated]
 
 ```
 28:
@@ -795,6 +795,13 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - Ἁγάρ
     SD:
         - Ἄγαρ
+2096:
+    AS:
+        - Εὔα, -ας, ἡ
+    N:
+        - Εὕα
+    SD:
+        - Εὖα
 ```
 
 ### CAPITALISATION + ACCENTUATION
