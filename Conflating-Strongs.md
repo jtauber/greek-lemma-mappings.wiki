@@ -517,9 +517,19 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ψύχος
 ```
 
-### ACCENTUATION (ONE HAS A GRAVE)
+### ACCENTUATION (MISSING) [automated]
 
-### ACCENTUATION (MISSING IN FOREIGN WORD)
+```
+4231:
+    AS:
+        - πραγματεύομαι
+    N:
+        - πραγματευομαι
+    SD:
+        - πραγματεύομαι
+```
+
+### ACCENTUATION (MISSING) + BREATHING [manual and incomplete]
 
 ```
 239:
