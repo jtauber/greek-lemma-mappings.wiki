@@ -6,11 +6,11 @@ Here I want to note some examples and some possible solutions as a background to
 
 ## Differences between {N} and {SD}
 
-I've (so far) gone through the first 500 Strongs numbers and categorised differences between {N} and {SD} (for some categories I've done more than the first 500).
+I've (so far) gone through the first 500 Strongs numbers and categorised differences between {N} and {SD} (for some categories I've automated it and done all Strongs).
 
 To be clear: some of these aren't that problematic. But I still give them as examples of the kind of thing going on.
 
-### BREATHING
+### BREATHING [automated]
 
 ```
 6:
@@ -149,7 +149,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἱκμάς
 ```
 
-### MEDIAL RHO BREATHING
+### MEDIAL RHO BREATHING [automated]
 
 ```
 368:
@@ -166,6 +166,112 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀναντιρρήτως
     SD:
         - ἀναντιῤῥήτως
+728:
+    AS:
+        - ἀρραβών
+    N:
+        - ἀρραβών
+    SD:
+        - ἀῤῥαβών
+731:
+    AS:
+        - ἄρρητος, -ον
+    N:
+        - ἄρρητος
+    SD:
+        - ἄῤῥητος
+732:
+    AS:
+        - ἄρρωστος, -ον
+    N:
+        - ἄρρωστος
+    SD:
+        - ἄῤῥωστος
+1005:
+    AS:
+        - βορρᾶς, -ᾶ
+    N:
+        - βορρᾶς
+    SD:
+        - βοῤῥᾶς
+1116:
+    AS:
+        - Γόμορρα, -ας, ἡ, and -ων, τά
+    N:
+        - Γόμορρα
+    SD:
+        - Γόμοῤῥα
+2292:
+    AS:
+        - θαρρέω, -ῶ
+    N:
+        - θαρρέω
+    SD:
+        - θαῤῥέω
+3954:
+    AS:
+        - παρρησία, -ας, ἡ
+    N:
+        - παρρησία
+    SD:
+        - παῤῥησία
+3955:
+    AS:
+        - παρρησιάζομαι
+    N:
+        - παρρησιάζομαι
+    SD:
+        - παῤῥησιάζομαι
+4206:
+    AS:
+        - πόρρω
+    N:
+        - πόρρω
+    SD:
+        - πόῤῥω
+4207:
+    AS:
+        - πόρρωθεν
+    N:
+        - πόρρωθεν
+    SD:
+        - πόῤῥωθεν
+4449:
+    AS:
+        - πυρράζω
+    N:
+        - πυρράζω
+    SD:
+        - πυῤῥάζω
+4450:
+    AS:
+        - πυρρός -ά, -όν
+    N:
+        - πυρρός
+        - Πύρρος
+    SD:
+        - πυῤῥός
+4564:
+    AS:
+        - Σάρρα, -ας, ἡ
+    N:
+        - Σάρρα
+    SD:
+        - Σάῤῥα
+5488:
+    AS:
+        - χαρράν
+    N:
+        - Χαρράν
+    SD:
+        - Χαῤῥάν
+5493:
+    AS:
+        - χείμμαρος, -ον
+    N:
+        - χείμαρρος
+    SD:
+        - χείμαῤῥος
 ```
 
 ### ACCENTUATION
