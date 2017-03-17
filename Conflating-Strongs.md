@@ -804,7 +804,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - Εὖα
 ```
 
-### CAPITALISATION + ACCENTUATION
+### CAPITALISATION + ACCENTUATION [automated]
 
 ```
 5:
