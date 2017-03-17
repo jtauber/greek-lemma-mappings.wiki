@@ -381,6 +381,13 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - διακούω
     SD:
         - διακούομαι
+1278:
+    AS:
+        - δια-πονέω, -ῶ
+    N:
+        - διαπονέομαι
+    SD:
+        - διαπονέω
 1291:
     AS:
         - δια-στελλω
@@ -528,6 +535,20 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ὀρέγω
     SD:
         - ὀρέγομαι
+3987:
+    AS:
+        - πειράω
+    N:
+        - πειράομαι
+    SD:
+        - πειράω
+4035:
+    AS:
+        - περι-λείπομαι
+    N:
+        - περιλείπομαι
+    SD:
+        - περιλείπω
 4046:
     AS:
         - περι-ποιέω, -ῶ
@@ -591,6 +612,13 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - προτρέπω
     SD:
         - προτρέπομαι
+4576:
+    AS:
+        - σέβω
+    N:
+        - σέβω
+    SD:
+        - σέβομαι
 4754:
     AS:
         - στρατεύω
@@ -633,6 +661,14 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - συνευωχέομαι
     SD:
         - συνευωχέω
+4934:
+    AS:
+        - συν-τίθημι
+    N:
+        - συνεπιτίθημι
+        - συντίθημι
+    SD:
+        - συντίθεμαι
 5229:
     AS:
         - ὑπερ-αίρω
