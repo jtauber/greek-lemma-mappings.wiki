@@ -452,7 +452,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀντικρύ
 ```
 
-### ACTIVE VS MIDDLE
+### ACTIVE VS MIDDLE [automated]
 
 ```
 138:
