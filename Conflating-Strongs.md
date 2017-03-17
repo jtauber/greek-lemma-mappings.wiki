@@ -529,6 +529,173 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - πραγματεύομαι
 ```
 
+### IOTA SUBSCRIPT [automated]
+
+```
+363:
+    AS:
+        - ἀνα-μιμνήσκω
+    N:
+        - ἀναμιμνῄσκω
+    SD:
+        - ἀναμιμνήσκω
+599:
+    AS:
+        - ἀπο-θνῄσκω
+    N:
+        - ἀποθνῄσκω
+    SD:
+        - ἀποθνήσκω
+1295:
+    AS:
+        - δια-σώζω
+    N:
+        - διασῴζω
+    SD:
+        - διασώζω
+1500:
+    AS:
+        - εἰκῇ, adv.
+    N:
+        - εἰκῇ
+    SD:
+        - εἰκῆ
+1878:
+    AS:
+        - ἐπ-ανα-μιμνήσκω
+    N:
+        - ἐπαναμιμνῄσκω
+    SD:
+        - ἐπαναμιμνήσκω
+2225:
+    AS:
+        - ζωογονέω, -ῶ
+    N:
+        - ζῳογονέω
+    SD:
+        - ζωογονέω
+2226:
+    AS:
+        - ζῷον, -ου, τό
+    N:
+        - ζῷον
+    SD:
+        - ζῶον
+2227:
+    AS:
+        - ζωο-ποιέω, ῶ
+    N:
+        - ζῳοποιέω
+    SD:
+        - ζωοποιέω
+2264:
+    AS:
+        - Ἡρῴδης, -ου, ὁ
+    N:
+        - Ἡρῴδης
+    SD:
+        - Ἡρώδης
+2265:
+    AS:
+        - Ἡρῳδιανοί, -ῶν, οἱ
+    N:
+        - Ἡρῳδιανοί
+    SD:
+        - Ἡρωδιανοί
+2266:
+    AS:
+        - Ἡρῳδιάς, -άδος, ἡ
+    N:
+        - Ἡρῳδιάς
+    SD:
+        - Ἡρωδιάς
+2267:
+    AS:
+        - Ἡρῳδίων, -ωνος, ὁ
+    N:
+        - Ἡρῳδίων
+    SD:
+        - Ἡρωδίων
+2348:
+    AS:
+        - θνήσκω
+    N:
+        - θνῄσκω
+    SD:
+        - θνήσκω
+2931:
+    AS:
+        - κρυΦῇ
+    N:
+        - κρυφῇ
+    SD:
+        - κρυφῆ
+2977:
+    AS:
+        - λάθρᾳ
+    N:
+        - λάθρᾳ
+    SD:
+        - λάθρα
+3403:
+    AS:
+        - μιμνήσκω
+    N:
+        - μιμνῄσκω
+    SD:
+        - μιμνήσκω
+3839:
+    AS:
+        - πάντῃ
+    N:
+        - πάντῃ
+    SD:
+        - πάντη
+4408:
+    AS:
+        - πρῷρα, -ης, ἡ
+    N:
+        - πρῷρα
+    SD:
+        - πρῶρα
+4880:
+    AS:
+        - συν-απο-θνήσκω
+    N:
+        - συναποθνῄσκω
+    SD:
+        - συναποθνήσκω
+4982:
+    AS:
+        - σώζω
+    N:
+        - σῴζω
+    SD:
+        - σώζω
+5174:
+    AS:
+        - Τρῳάς, -άδος, ἡ
+    N:
+        - Τρῳάς
+    SD:
+        - Τρωάς
+5279:
+    AS:
+        - ὑπο-μιμνήσκω
+    N:
+        - ὑπομιμνῄσκω
+    SD:
+        - ὑπομιμνήσκω
+5609:
+    AS:
+        - ᾠόν
+    N:
+        - ᾠόν
+    SD:
+        - ὠόν
+```
+
+
 ### ACCENTUATION (MISSING) + BREATHING [manual and incomplete]
 
 ```
@@ -541,7 +708,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀλληλουϊα
 ```
 
-### ACCENTUATION + IOTA SUBSCRIPT
+### ACCENTUATION + IOTA SUBSCRIPT [manual and incomplete]
 
 ```
 121:
@@ -553,19 +720,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἄθωος
 ```
 
-### IOTA SUBSCRIPT
-
-```
-363:
-    AS:
-        - ἀνα-μιμνήσκω
-    N:
-        - ἀναμιμνῄσκω
-    SD:
-        - ἀναμιμνήσκω
-```
-
-### ACCENTUATION + BREATHING
+### ACCENTUATION + BREATHING [manual and incomplete]
 
 ```
 28:
