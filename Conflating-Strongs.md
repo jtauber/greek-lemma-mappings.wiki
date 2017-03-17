@@ -1452,7 +1452,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀνακεφαλαίομαι
 ```
 
-### DIFFERENT DEGREES
+### DIFFERENT DEGREES [ος/οτερος ος/ωτερος ης/εστατος automated]
 
 ```
 196:
@@ -1476,6 +1476,27 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀνεκτός
     SD:
         - ἀνεκτότερος
+1647:
+    AS:
+        - ἐλαχιστότερος
+    N:
+        - ἐλάχιστος
+    SD:
+        - ἐλαχιστότερος
+2123:
+    AS:
+        - εὔ-κοπος, -ον
+    N:
+        - εὔκοπος
+    SD:
+        - εὐκοπώτερος
+5114:
+    AS:
+        - τομός, -ή, -όν
+    N:
+        - τομός
+    SD:
+        - τομώτερος
 ```
 
 ### SINGULAR VS PLURAL
