@@ -1240,7 +1240,7 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ὑπεραίρομαι
 ```
 
-### NOMINATIVE / ACCUSATIVE (COULD BE CROSS-OVER ADJECTIVE)
+### NOMINATIVE / ACCUSATIVE (COULD BE CROSS-OVER ADJECTIVE) [ος/ον automated]
 
 ```
 211:
@@ -1250,6 +1250,14 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀλάβαστρος
     SD:
         - ἀλάβαστρον
+299:
+    AS:
+        - ἄ-μωμος, -ον
+    N:
+        - ἄμωμον
+        - ἄμωμος
+    SD:
+        - ἄμωμος
 499:
     AS:
         - ἀντί-τυπος, -ον
@@ -1257,6 +1265,99 @@ To be clear: some of these aren't that problematic. But I still give them as exa
         - ἀντίτυπος
     SD:
         - ἀντίτυπον
+1494:
+    AS:
+        - εἰδωλόθυτος, -ον
+    N:
+        - εἰδωλόθυτος
+        - ἱερόθυτος
+    SD:
+        - εἰδωλόθυτον
+1549:
+    AS:
+        - ἔκ-γονος, -ον
+    N:
+        - ἔκγονος
+    SD:
+        - ἔκγονον
+1595:
+    AS:
+        - ἐκούσιος, -ον
+    N:
+        - ἑκούσιος
+    SD:
+        - ἑκούσιον
+1773:
+    AS:
+        - ἔννυχος, -ον
+    N:
+        - ἔννυχος
+    SD:
+        - ἔννυχον
+2435:
+    AS:
+        - ἱλαστήριος, -α, -ον
+    N:
+        - ἱλαστήριος
+    SD:
+        - ἱλαστήριον
+3440:
+    AS:
+        - μόνον
+    N:
+        - μόνος
+    SD:
+        - μόνον
+3897:
+    AS:
+        - παρα-πλήσιος, -α, -ον
+    N:
+        - παραπλήσιος
+    SD:
+        - παραπλήσιον
+4386:
+    N:
+        - πρότερος
+    SD:
+        - πρότερον
+4412:
+    N:
+        - πρῶτος
+    SD:
+        - πρῶτον
+4556:
+    AS:
+        - σάρδιον, -ον, τ
+    N:
+        - σάρδιον
+    SD:
+        - σάρδιος
+4992:
+    AS:
+        - σωτήριος, -ον
+    N:
+        - σωτήριος
+    SD:
+        - σωτήριον
+5072:
+    AS:
+        - τετράμηνος, -ον
+    N:
+        - τετράμηνος
+    SD:
+        - τετράμηνον
+5150:
+    AS:
+        - τρίμηνος, -ον
+    N:
+        - τρίμηνος
+    SD:
+        - τρίμηνον
+5305:
+    N:
+        - ὕστερος
+    SD:
+        - ὕστερον
 ```
 
 ### MINOR SPELLING
